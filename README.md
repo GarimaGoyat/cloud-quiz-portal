@@ -1,11 +1,5 @@
 # Serverless Online Quiz Portal using AWS
 
-| Team member | Roll No. |
-|---|---|
-| Sanchita Jain | 1024031020 |
-| Lakshay Gambhir | 1024031026 |
-| Rachita Arora | 1024030967 |
-
 ## Abstract
 
 A simple online quiz portal for students and faculty. Students register, attempt timed quizzes and see their scores once faculty publish them. Faculty create and manage quizzes, questions and durations, and view all student results. The portal is built entirely from AWS managed services, and shows how they can be combined into a secure, scalable web application that runs within the AWS Free Tier.
