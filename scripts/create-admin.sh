@@ -1,15 +1,11 @@
 #!/usr/bin/env bash
-# Creates a faculty (admin) account. Only people with AWS access can run this,
-# which is why nobody can make themselves an admin from the website.
-#
+# Creates a faculty account in Cognito; requires AWS access.
 # Usage: ./scripts/create-admin.sh <email> "<Full Name>"
-# Cognito emails the user a temporary password; they choose a new one at first login.
+# Cognito sends a temporary password for the user's first login.
 set -euo pipefail
 
 
-
-# Cognito user pool of the quiz-portal stack (SAM output "UserPoolId").
-# If the stack is ever deleted and deployed again, update this ID.
+# Set this to the deployed stack's UserPoolId output.
 POOL_ID="ap-south-1_wUiZWCl1R"
 
 if [ "$#" -ne 2 ]; then
