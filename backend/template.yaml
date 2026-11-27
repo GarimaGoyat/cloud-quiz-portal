@@ -1,3 +1,4 @@
+# Defines the AWS resources and permissions used by the quiz portal.
 AWSTemplateFormatVersion: '2010-09-09'
 Transform: AWS::Serverless-2016-10-31
 Description: Serverless Online Quiz Portal (S3, Cognito, API Gateway, Lambda, DynamoDB, CloudWatch)
