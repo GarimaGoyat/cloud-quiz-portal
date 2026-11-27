@@ -1,15 +1,16 @@
+# Dependencies, generated builds, and local environment files.
 node_modules/
 dist/
 .aws-sam/
 .env
 .DS_Store
 
-# Project proposal PDF has team phone numbers; keep it out of the public repo
+# Keep proposal documents with personal details out of the repository.
 *.pdf
 
 docs/
-# Planning documents stay local
+# Planning documents stay local.
 docs/
 
-# Presentation stays local
+# Presentations stay local.
 *.pptx

@@ -66,3 +66,6 @@ aws s3 sync dist s3://<WebsiteBucket> --delete
 cd ..
 ./scripts/create-admin.sh faculty@example.com "Faculty Name"
 ```
+
+Run the account script with AWS credentials for the deployed stack; the new faculty
+member receives a temporary password from Cognito.
