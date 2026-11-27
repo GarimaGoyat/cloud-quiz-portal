@@ -14,7 +14,8 @@ export const adminHandler = (event) => handle(event, adminRoutes, true);
 
 async function handle(event, routes, adminOnly) {
   const startedAt = Date.now();
-  const routeKey = `${event.httpMethod} ${event.resource}`; // e.g. "POST /quizzes/{quizId}/start"
+  const routeKey = `${event.httpMethod} ${event.resource}`; 
+  // e.g. "POST /quizzes/{quizId}/start"
   const user = getUser(event);
 
   let response;

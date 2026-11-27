@@ -6,6 +6,8 @@
 # Cognito emails the user a temporary password; they choose a new one at first login.
 set -euo pipefail
 
+
+
 # Cognito user pool of the quiz-portal stack (SAM output "UserPoolId").
 # If the stack is ever deleted and deployed again, update this ID.
 POOL_ID="ap-south-1_wUiZWCl1R"

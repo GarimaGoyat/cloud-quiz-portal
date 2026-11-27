@@ -17,6 +17,7 @@ import EditQuiz from './pages/admin/Quiz.jsx';
 import QuizResults from './pages/admin/Results.jsx';
 import './styles.css';
 
+
 // Sends logged-out users to login, and each role away from the other role's pages.
 // This is only for convenience: the API checks the role on every request.
 function Protected({ role, children }) {
